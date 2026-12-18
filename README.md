@@ -23,11 +23,6 @@ A responsive, interactive personal developer portfolio showcasing my web develop
 
 ---
 
-## 📸 Preview
-
-![Portfolio Preview](./assets/preview.png)
-*(Tip: Replace `./assets/preview.png` with a real screenshot of your homepage!)*
-
 ---
 
 ## 🚀 Getting Started
@@ -44,31 +39,6 @@ To run or customize this portfolio locally:
    ```
 3. **Open in your browser**
    Open `index.html` directly in your browser, or use the **Live Server** extension in VS Code for hot-reloading.
-
----
-
-## 📂 Project Structure
-
-```text
-Aadarsh-portfolio/
-├── index.html        # Main landing page
-├── assets/           # Images, icons, and media files
-├── css/              # Stylesheets
-├── js/               # Interactive scripts
-└── README.md         # Project documentation
-```
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com) or submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ---
 
