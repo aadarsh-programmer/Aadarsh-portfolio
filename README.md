@@ -22,24 +22,6 @@ A responsive, interactive personal developer portfolio showcasing my web develop
 * **Hosting:** GitHub Pages
 
 ---
-
----
-
-## 🚀 Getting Started
-
-To run or customize this portfolio locally:
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate to the project directory**
-   ```bash
-   cd Aadarsh-portfolio
-   ```
-3. **Open in your browser**
-   Open `index.html` directly in your browser, or use the **Live Server** extension in VS Code for hot-reloading.
-
 ---
 
 ## 📫 Contact
