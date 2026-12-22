@@ -4,32 +4,47 @@ A responsive, interactive personal developer portfolio showcasing my web develop
 
 🔗 **Live Demo:** https://aadarsh-programmer.github.io/Aadarsh-portfolio/
 
----
+# Aadarsh Portfolio
 
-## ✨ Features
+Hi! I'm Aadarsh, and this is my personal portfolio website.
 
-* **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens.
-* **Project Showcase:** Highlights key builds with descriptions, tech stacks, and direct repository/demo links.
-* **Interactive UI:** Smooth navigation, dynamic elements, and clean visual hierarchy.
-* **Open-Source Friendly:** Structured codebase ready for community contributions and Winter of Code enhancements.
-* **Contact Form** You can send me any message using the contact form below in portfolio website
----
+I made this website to introduce myself, show some of my projects, and share what I'm learning in web development.
 
-## 🛠️ Built With
+## About the Project
 
-* **Frontend:** HTML5, CSS3, JavaScript (ES6+)
-* **Version Control:** Git & GitHub
-* **Hosting:** GitHub Pages
+This is one of my web development projects. I wanted to create a website 
 
----
----
+I'm still learning and improving my coding skills 
 
-## 📫 Contact
+## What You Can Find Here
 
-* **GitHub:** https://github.com/aadarsh-programmer
-* **Portfolio:** (https://aadarsh-programmer.github.io/Aadarsh-portfolio/)
-* **Email:** adeveloper229@gmail.com
+- A little introduction about me
+- My skills and technologies
+- My projects
+- Information about me
+- Ways to contact me
 
----
+## Technologies
 
-⭐ *If you like this project, feel free to give it a star!*
+- HTML
+- CSS
+- JavaScript
+
+## Running the Project
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Find `index.html`.
+4. Open it in your browser.
+
+## What I Learned
+
+While working on this project, I practised building web pages, styling elements with CSS, and adding interactions with JavaScript.
+
+I also learned more about organizing project files and fixing bugs.
+
+## Source Code
+
+[GitHub Repository](https://github.com/aadarsh-programmer/Aadarsh-portfolio)
+
+--
